@@ -67,9 +67,10 @@ i am a proshipper, darkshipper and comshipper, purely for my own joy
    i often get overwhelmed when i don't understand things, get left out, or are around too many people, this will usually result in me going to my island, ending up making my derealisation worse, and often results in an iwec put in my name, despite it, i find it really nice if u even come check up on me, i sorta use it as a cry for help
     </details>
 </div>
-<p align="center">
-<img width="820" height="620" alt="puso2gif" src="https://github.com/user-attachments/assets/628b9295-fbb5-4916-9e97-f59e867ea566" />
-</p>
+<br>
+<div align="center">
+  <details>
+    <summary>userboxes i relate to</summary>
 <img width="1149" height="295" alt="Untitled793_20261122135334" src="https://github.com/user-attachments/assets/e68627a9-fe9b-42b0-92c3-8c0c94e6b971" />
 <img width="1149" height="295" alt="Untitled793_20261122135428" src="https://github.com/user-attachments/assets/8c53b9e7-3563-4aec-a586-beb0b747cd84" />
 <img width="1149" height="295" alt="Untitled793_20261122135521" src="https://github.com/user-attachments/assets/bc0f6fe7-b7cf-49f6-a02d-719dcc13667c" />
@@ -91,3 +92,9 @@ i am a proshipper, darkshipper and comshipper, purely for my own joy
 <img width="1149" height="295" alt="Untitled793_20261122141109" src="https://github.com/user-attachments/assets/7407efee-ae44-43cc-8141-4f8386015bc9" />
 <img width="1149" height="295" alt="Untitled793_20261122141134" src="https://github.com/user-attachments/assets/fe949f89-f094-4840-9df5-e452448db810" />
 <img width="1149" height="295" alt="Untitled793_20261122141227" src="https://github.com/user-attachments/assets/3e132415-7b63-4a6a-8e96-64c1fa0541f2" />
+       </details>
+</div>
+<br>
+<p align="center">
+<img width="820" height="620" alt="puso2gif" src="https://github.com/user-attachments/assets/628b9295-fbb5-4916-9e97-f59e867ea566" />
+</p>
