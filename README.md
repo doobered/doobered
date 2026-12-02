@@ -10,7 +10,7 @@ doober ♡ she/her or any
  </p>
  <br>
 <p align="center">
-diagnosed autism . chronic anxiety ♡ susp (with medical approval) ocd . derealisation . chronic depression
+diagnosed lvl 2 autism . chronic anxiety ♡ susp (with medical approval) adhd . ocd . derealisation . chronic depression
  <br><br>
 <p align="center">
 strawpage
