@@ -1,4 +1,4 @@
-<img width="820" height="620" alt="pusogif" src="https://github.com/user-attachments/assets/a486e49d-b33a-4792-98f1-0e0bee60ae60" />
+<img width="820" height="620" alt="69abdd64-ceb1-4d09-85da-25594d2a3af2 (1)" src="https://github.com/user-attachments/assets/ffb1e562-f21b-4690-a481-4e4a578a6978" />
 
  <br><br>
 <p align="center">
