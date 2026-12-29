@@ -24,7 +24,9 @@ strawpage
 </a>
  </p>
  <br>
+ <p align="center">
  <img width="236" height="236" alt="Untitled813_20261229213022" src="https://github.com/user-attachments/assets/8abe218f-9d3b-4198-8623-b6bad5342441" />
+ </p>
  <br>
  <p align="center">
  atabook
