@@ -1,4 +1,5 @@
-<img width="820" height="620" alt="69abdd64-ceb1-4d09-85da-25594d2a3af2 (1)" src="https://github.com/user-attachments/assets/ffb1e562-f21b-4690-a481-4e4a578a6978" />
+<img width="800" height="501" alt="be32e69a-f283-4381-89d8-fa0d27ecdc66" src="https://github.com/user-attachments/assets/709b4618-6a44-4dc6-8df7-8905d1c52d83" />
+
 
  <br><br>
 <p align="center">
@@ -67,7 +68,3 @@ i am a proshipper, darkshipper and comshipper, purely for my own joy
    i often get overwhelmed when i don't understand things, get left out, or are around too many people, this will usually result in me going to my island, ending up making my derealisation worse, and often results in an iwec put in my name, despite it, i find it really nice if u even come check up on me, i sorta use it as a cry for help
     </details>
 </div>
-<br>
-<p align="center">
-<img width="820" height="620" alt="puso2gif" src="https://github.com/user-attachments/assets/628b9295-fbb5-4916-9e97-f59e867ea566" />
-</p>
