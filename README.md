@@ -20,7 +20,7 @@ strawpage
  </p>
   <p align="center">
 <a href="https://doobered.straw.page">
-  <img width="736" height="736" alt="Untitled813_20261229212703" src="https://github.com/user-attachments/assets/7259bde1-9257-4da0-81b5-b05183cc71db" />
+  <img width="236" height="236" alt="Untitled813_20261229212703" src="https://github.com/user-attachments/assets/7259bde1-9257-4da0-81b5-b05183cc71db" />
 </a>
  </p>
  <br>
@@ -30,7 +30,7 @@ strawpage
   </p>
    <p align="center">
    <a href="https://xpale.atabook.org">
-   <img width="736" height="736" alt="Untitled813_20261229213106" src="https://github.com/user-attachments/assets/ea1102ac-2072-4632-bf97-1ed0ec276468" />
+   <img width="236" height="236" alt="Untitled813_20261229213106" src="https://github.com/user-attachments/assets/ea1102ac-2072-4632-bf97-1ed0ec276468" />
 </p>
  
   <div align="center">
